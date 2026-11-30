@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GitHubPortfolio.Api/GitHubPortfolio.Api.csproj" />
+  <Project Path="GitHubPortfolio.Service/GitHubPortfolio.Service.csproj" />
+</Solution>
